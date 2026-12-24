@@ -2,6 +2,12 @@
 
 Static portfolio website built for cybersecurity, SOC/MDR, incident response, endpoint security, Linux/infrastructure, network support and enterprise IT opportunities in Dallas–Fort Worth.
 
+## Enterprise lab
+
+[Architecture and milestones](docs/enterprise-lab-roadmap.md) · [Project blueprint](docs/enterprise-lab-blueprint.md) · [First ticket · RHEL host inventory](https://github.com/igorpereirabarba/igor-cybersecurity-portfolio/issues/1)
+
+The enterprise lab starts from a clean RHEL installation. The first milestone is to assess the host for a single isolated Linux VM. The previous Ubuntu-based monitoring lab remains a completed case study. Splunk and Sysmon will be rebuilt and verified separately in a later milestone.
+
 ## Highlights
 
 - Responsive, dependency-free HTML/CSS/JavaScript
